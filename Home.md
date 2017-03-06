@@ -9,3 +9,6 @@ grep -r 'string' /path
 ```sh
 find /path -type f -exec sed -i 's/oldstr/newstr/g' {} \;
 ```
+
+## TensorFlow Note
+https://autodiff-workshop.github.io/slides/JeffDean.pdf
