@@ -16,4 +16,5 @@ find /path -type f -exec sed -i 's/oldstr/newstr/g' {} \;
 
 ## TensorFlow Note
 https://autodiff-workshop.github.io/slides/JeffDean.pdf  
-https://developers.googleblog.com/2017/03/xla-tensorflow-compiled.html
+https://developers.googleblog.com/2017/03/xla-tensorflow-compiled.html  
+http://ci.tensorflow.org/
