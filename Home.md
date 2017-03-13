@@ -6,7 +6,7 @@ grep -r 'string' /path
 ```
 ### Compare two dirs (test1, test2)
 ```sh
-diff -r test1 test2
+diff -ryN test1 test2
 ```
 
 ### Find and replace a string in all files
