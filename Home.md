@@ -6,12 +6,21 @@ grep -r 'string' /path
 ```
 ### Compare two dirs (test1, test2)
 ```sh
-diff -ryN test1 test2
+diff -rN test1 test2
 ```
 
 ### Find and replace a string in all files
 ```sh
 find /path -type f -exec sed -i 's/oldstr/newstr/g' {} \;
+```
+
+### Find the Linux version
+```sh
+cat /proc/version
+uname -a
+lsb_release -a
+cat /etc/redhat-release
+cat /etc/issue
 ```
 
 ## TensorFlow Note
