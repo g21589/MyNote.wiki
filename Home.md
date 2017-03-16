@@ -26,4 +26,5 @@ cat /etc/issue
 ## TensorFlow Note
 https://autodiff-workshop.github.io/slides/JeffDean.pdf  
 https://developers.googleblog.com/2017/03/xla-tensorflow-compiled.html  
-http://ci.tensorflow.org/
+http://ci.tensorflow.org/  
+https://ci.tensorflow.org/view/Nightly/job/nightly-matrix-linux-gpu/TF_BUILD_IS_OPT=OPT,TF_BUILD_IS_PIP=PIP,TF_BUILD_PYTHON_VERSION=PYTHON2,label=gpu-linux/
