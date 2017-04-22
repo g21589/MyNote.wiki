@@ -24,8 +24,11 @@ cat /etc/issue
 ```
 
 ## TensorFlow Note
+### XLA
 https://autodiff-workshop.github.io/slides/JeffDean.pdf  
 https://developers.googleblog.com/2017/03/xla-tensorflow-compiled.html  
+
+### Nightly Build
 http://ci.tensorflow.org/  
 https://ci.tensorflow.org/view/Nightly/job/nightly-matrix-linux-gpu/TF_BUILD_IS_OPT=OPT,TF_BUILD_IS_PIP=PIP,TF_BUILD_PYTHON_VERSION=PYTHON2,label=gpu-linux/
 
@@ -33,3 +36,6 @@ https://ci.tensorflow.org/view/Nightly/job/nightly-matrix-linux-gpu/TF_BUILD_IS_
 https://github.com/warmspringwinds/tensorflow_notes  
 http://warmspringwinds.github.io/tensorflow/tf-slim/2016/12/21/tfrecords-guide/  
 https://github.com/tensorflow/tensorflow/blob/master/tensorflow/contrib/slim/python/slim/data/tfexample_decoder.py
+
+### Slim walkthrough multi-gpus
+https://github.com/woodthom2/models/blob/766b1c10a1d9f98194396bc8a0b990587d5e1e0c/slim/slim_walkthrough_multi_gpu.ipynb
