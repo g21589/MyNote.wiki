@@ -39,3 +39,6 @@ https://github.com/tensorflow/tensorflow/blob/master/tensorflow/contrib/slim/pyt
 
 ### Slim walkthrough multi-gpus
 https://github.com/woodthom2/models/blob/766b1c10a1d9f98194396bc8a0b990587d5e1e0c/slim/slim_walkthrough_multi_gpu.ipynb
+
+
+https://www.f2pool.com/eth/0x67ac912d4862d9dfad6a088509f0cb1f116939ac
