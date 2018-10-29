@@ -1,5 +1,6 @@
 # Models
 Mean teachers are better role models  
+https://github.com/CuriousAI/mean-teacher  
 https://stackoverflow.com/questions/43368241/student-teacher-model-in-keras
 
 # MyNote
