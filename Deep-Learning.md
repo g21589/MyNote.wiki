@@ -1,3 +1,7 @@
+# Models
+Mean teachers are better role models  
+https://stackoverflow.com/questions/43368241/student-teacher-model-in-keras
+
 # MyNote
 ## Linux Note
 ### Find string in all files
