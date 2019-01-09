@@ -1,4 +1,5 @@
 # Jupyter Notebook
+### https://github.com/oschuett/appmode
 ### Widget  (ipywidgets)
 1. Plotly (FigureWidget) 
 2. lineup_widget
