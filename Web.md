@@ -1,5 +1,8 @@
 # Jupyter Notebook
-### https://github.com/oschuett/appmode
+### Jupyter kernel/ext
+1. jupyter-kernel-gateway https://jupyter-kernel-gateway.readthedocs.io/en/latest/
+2. https://github.com/oschuett/appmode
+
 ### Widget  (ipywidgets)
 1. Plotly (FigureWidget) 
 2. lineup_widget
