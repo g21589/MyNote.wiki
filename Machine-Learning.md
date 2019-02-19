@@ -5,3 +5,6 @@
 
 # ML lib
 1. mlxtend https://github.com/rasbt/mlxtend
+
+# Reference
+1. https://plot.ly/scikit-learn/
