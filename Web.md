@@ -7,7 +7,8 @@
 1. Plotly (FigureWidget) 
 2. lineup_widget
 3. ipyaggrid
-4. https://blog.jupyter.org/authoring-custom-jupyter-widgets-2884a462e724
+4. https://github.com/jupyter/dashboards
+5. https://blog.jupyter.org/authoring-custom-jupyter-widgets-2884a462e724
 
 ### Non-widget
 1. pyecharts (EChart)
