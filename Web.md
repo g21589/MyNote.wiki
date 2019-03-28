@@ -19,3 +19,6 @@
 2. gridster.js http://dsmorse.github.io/gridster.js
 3. Muuri https://haltu.github.io/muuri
 4. React-Grid-Layout https://github.com/STRML/react-grid-layout
+
+# flask
+https://www.quora.com/How-do-I-serve-large-CSV-files-using-flask
