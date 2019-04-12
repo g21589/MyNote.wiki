@@ -22,3 +22,6 @@
 
 # flask
 https://www.quora.com/How-do-I-serve-large-CSV-files-using-flask
+
+# Code editor
+https://github.com/Microsoft/monaco-editor
