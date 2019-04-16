@@ -6,5 +6,8 @@
 # ML lib
 1. mlxtend https://github.com/rasbt/mlxtend
 
+# Matplotlib
+1. https://towardsdatascience.com/animations-with-matplotlib-d96375c5442c
+
 # Reference
 1. https://plot.ly/scikit-learn/
