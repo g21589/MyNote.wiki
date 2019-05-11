@@ -25,3 +25,6 @@ https://www.quora.com/How-do-I-serve-large-CSV-files-using-flask
 
 # Code editor
 https://github.com/Microsoft/monaco-editor
+
+# GUI data controller library
+https://github.com/dataarts/dat.gui
