@@ -1,3 +1,9 @@
+# pyArrow
+http://www.idataskys.com/2019/01/21/pyarrow%E5%88%9D%E6%8E%A2/
+http://satoru.rocks/2018/08/fastest-way-to-serialize-array/
+http://tech.dianwoda.com/2019/04/01/yong-apachearrowjia-su-pyspark/
+
+# Others
 https://stackoverflow.com/questions/40653813/how-to-specify-schema-for-csv-file-without-using-scala-case-class  
 https://stackoverflow.com/questions/29704333/spark-load-csv-file-as-dataframe  
 https://mingchen0919.github.io/learning-apache-spark/conversion-between-rdd-and-dataframe.html  
