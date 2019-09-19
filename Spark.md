@@ -1,5 +1,6 @@
 # Install
 * PySpark on Yarn的相關依賴的解決方式 https://www.jianshu.com/p/df0a189ff28b
+* PySpark使用自帶anaconda來spark-submit方法 https://blog.csdn.net/crookie/article/details/78351095
 
 # pyArrow
 * 使用Apache Arrow助力PySpark資料處理 https://www.jishuwen.com/d/2uyO/zh-tw
