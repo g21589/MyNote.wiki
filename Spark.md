@@ -10,6 +10,7 @@
 
 # Note
 * Hive partitioning vs bucketing https://github.com/vaquarkhan/Apache-Kafka-poc-and-notes/wiki/What-is-the-difference-between-partitioning-and-bucketing-a-table-in-Hive-%3F
+* Pandas UDF https://kknews.cc/zh-tw/code/grbz9ee.html
 
 # Others
 * https://stackoverflow.com/questions/40653813/how-to-specify-schema-for-csv-file-without-using-scala-case-class  
