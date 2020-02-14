@@ -15,6 +15,9 @@
 * https://kknews.cc/zh-tw/code/grbz9ee.html
 * https://www.itread01.com/content/1544709722.html
 
+# RDD
+* https://stackoverflow.com/questions/23995040/write-to-multiple-outputs-by-key-spark-one-spark-job
+
 # Others
 * https://stackoverflow.com/questions/40653813/how-to-specify-schema-for-csv-file-without-using-scala-case-class  
 * https://stackoverflow.com/questions/29704333/spark-load-csv-file-as-dataframe  
