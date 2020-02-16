@@ -23,3 +23,6 @@
 * https://stackoverflow.com/questions/29704333/spark-load-csv-file-as-dataframe  
 * https://mingchen0919.github.io/learning-apache-spark/conversion-between-rdd-and-dataframe.html  
 * https://stackoverflow.com/questions/47393001/how-to-save-a-huge-pandas-dataframe-to-hdfs
+
+# 調用jar中的UDF，減少python與JVM的交互
+* https://xiaoyue26.github.io/2019/05/08/2019-05/%E5%B0%86pyspark%E4%B8%AD%E7%9A%84UDF%E5%8A%A0%E9%80%9F50/
