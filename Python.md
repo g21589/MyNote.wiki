@@ -4,3 +4,26 @@ https://medium.com/bigdatarepublic/advanced-pandas-optimize-speed-and-memory-a65
 # Async I/O
 * https://kknews.cc/zh-tw/code/4vvverq.html
 * multiprocessing vs. multithreading vs. asyncio https://stackoverflow.com/questions/27435284/multiprocessing-vs-multithreading-vs-asyncio-in-python-3-4
+
+```python
+import asyncio, nest_asyncio
+nest_asyncio.apply() # Fix asyncio bug in IPython (RuntimeError: This event loop is already running)
+
+async def example1(): # 定義一個中間會被中斷的協程
+    print("Start example1 coroutin.")
+    await asyncio.sleep(1) # 中斷協程一秒
+    print("Finish example1 coroutin.")
+
+async def example2(): # 定義一個協程
+    print("Start example2 coroutin.")
+    # do some process...
+    print("Finish example2 coroutin.")
+
+tasks = [
+    asyncio.ensure_future(example1()),
+    asyncio.ensure_future(example2()),
+]
+    
+loop = asyncio.get_event_loop()
+loop.run_until_complete(asyncio.wait(tasks))
+```
