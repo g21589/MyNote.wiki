@@ -8,6 +8,9 @@
 * http://satoru.rocks/2018/08/fastest-way-to-serialize-array/
 * http://tech.dianwoda.com/2019/04/01/yong-apachearrowjia-su-pyspark/
 
+# Structured Streaming
+* Writing Continuous Applications with Structured Streaming Python APIs in Apache Spark https://www.slideshare.net/databricks/writing-continuous-applications-with-structured-streaming-python-apis-in-apache-spark
+
 # Note
 * Hive partitioning vs bucketing https://github.com/vaquarkhan/Apache-Kafka-poc-and-notes/wiki/What-is-the-difference-between-partitioning-and-bucketing-a-table-in-Hive-%3F
 
