@@ -30,3 +30,6 @@ tasks = [
 loop = asyncio.get_event_loop()
 loop.run_until_complete(asyncio.wait(tasks))
 ```
+
+# Plotly
+https://pypi.org/project/kaleido/#files
