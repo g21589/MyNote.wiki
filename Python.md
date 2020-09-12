@@ -37,3 +37,6 @@ https://pypi.org/project/kaleido/#files
 # SQLAlchemy
 * https://hackmd.io/@shaoeChen/SJ9x3N9zz?type=view
 * https://my.oschina.net/yehun/blog/870947
+
+# FastAPI-with-SqlAlchemy
+* https://medium.com/@ahmed.nafies/fastapi-with-sqlalchemy-postgresql-and-alembic-and-of-course-docker-f2b7411ee396
