@@ -40,3 +40,9 @@ https://pypi.org/project/kaleido/#files
 
 # FastAPI-with-SqlAlchemy
 * https://medium.com/@ahmed.nafies/fastapi-with-sqlalchemy-postgresql-and-alembic-and-of-course-docker-f2b7411ee396
+
+# Kaleido
+./repos/kaleido/cc/kaleido.cc:453
+```c++
+void OnHeadlessBrowserStarted(headless::HeadlessBrowser* browser)
+```
