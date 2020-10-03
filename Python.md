@@ -43,6 +43,7 @@ https://pypi.org/project/kaleido/#files
 
 # Kaleido
 * https://chromium.googlesource.com/chromium/src/+/lkgr/headless/README.md#usage-as-a-c_library
+* https://source.chromium.org/chromium/chromium/src/+/master:headless/app/headless_example.cc
 * ./repos/kaleido/cc/kaleido.cc:453
 ```c++
 void OnHeadlessBrowserStarted(headless::HeadlessBrowser* browser)
