@@ -48,3 +48,10 @@ https://pypi.org/project/kaleido/#files
 ```c++
 void OnHeadlessBrowserStarted(headless::HeadlessBrowser* browser)
 ```
+Time: 26.1649 sec
+Time: 31.2114 sec
+
+Time: 3.2116 sec
+Time: 8.1961 sec
+
+Time: 0.412 sec
