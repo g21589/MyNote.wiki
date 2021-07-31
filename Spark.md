@@ -2,6 +2,9 @@
 * PySpark on Yarn的相關依賴的解決方式 https://www.jianshu.com/p/df0a189ff28b
 * PySpark使用自帶anaconda來spark-submit方法 https://blog.csdn.net/crookie/article/details/78351095
 
+# Cassandra
+* https://itnext.io/cassandra-optimizations-with-apache-spark-3ddf7f81ce43
+
 # pyArrow
 * 使用Apache Arrow助力PySpark資料處理 https://www.jishuwen.com/d/2uyO/zh-tw
 * http://www.idataskys.com/2019/01/21/pyarrow%E5%88%9D%E6%8E%A2/
