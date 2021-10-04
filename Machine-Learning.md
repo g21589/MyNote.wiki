@@ -3,6 +3,9 @@
 2. auto_ml https://github.com/ClimbsRocks/auto_ml
 3. auto-sklearn https://github.com/automl/auto-sklearn
 
+# Feature Engineering
+1. https://github.com/PacktPublishing/Feature-Engineering-Made-Easy/blob/master/Chapter04/Ch_4.ipynb
+
 # ML lib
 1. mlxtend https://github.com/rasbt/mlxtend
 
