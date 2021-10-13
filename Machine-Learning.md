@@ -6,6 +6,7 @@
 # NLP
 1. https://www.sbert.net/docs/installation.html
 2. https://towardsdatascience.com/topic-modeling-with-bert-779f7db187e6
+3. https://www.dataquest.io/blog/tutorial-text-classification-in-python-using-spacy/
 
 # Feature Engineering
 1. https://github.com/PacktPublishing/Feature-Engineering-Made-Easy/blob/master/Chapter04/Ch_4.ipynb
