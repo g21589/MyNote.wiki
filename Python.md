@@ -45,6 +45,26 @@ df = (
         .quantile(0.5)
         .collect()
 )
+
+# (
+#     pl.scan_parquet('./data/2019-Nov.parquet')  
+#         .collect(streaming=True)
+#         .write_parquet(
+#             './data/pq',
+#             partition_by=["brand"]
+#             #use_pyarrow=True,
+#             #pyarrow_options={"partition_cols": ["brand"]},
+#         )
+# )
+
+# p_mean = (
+#     df.select(['brand', 'price'])
+#         .group_by(["brand"])
+#         .quantile(0.5)
+#         .collect()
+# )
+
+# sum_df = p_mean.to_pandas()
 ```
 
 # Logging
