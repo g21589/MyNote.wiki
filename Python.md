@@ -1,3 +1,39 @@
+# Polars + S3
+```python
+import s3fs
+import numpy as np
+import pandas as pd
+import polars as pl
+import pyarrow.dataset as ds
+from pyarrow import fs
+
+
+storage_options = {
+    "key": "",
+    "secret": "",
+    "client_kwargs": {
+        "endpoint_url": "http://127.0.0.1:9000"
+    }
+}
+
+# fs = fs.S3FileSystem(endpoint_override=storage_options['client_kwargs']['endpoint_url'].replace("http://", "")), 
+#                      access_key=storage_options['key'], 
+#                      secret_key=storage_options['secret'])
+fs = s3fs.S3FileSystem(endpoint_url=storage_options['client_kwargs']['endpoint_url'], 
+                       key=storage_options['key'], 
+                       secret=storage_options['secret'])
+
+source = "s3://data/tripdata/*.parquet"
+
+dset = ds.dataset("s3://data/tripdata/yellow_tripdata_2024-01.parquet", format="parquet", filesystem=fs)
+df = (
+    pl.scan_pyarrow_dataset(dset)
+        .collect()
+)
+
+df = pl.scan_parquet(source, storage_options=storage_options)
+```
+
 # Logging
 https://docs.python.org/3/howto/logging-cookbook.html#logging-to-a-single-file-from-multiple-processes
 
