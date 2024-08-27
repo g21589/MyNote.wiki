@@ -1,5 +1,7 @@
 # Polars + S3
 ```python
+from io import BytesIO
+import os
 import s3fs
 import numpy as np
 import pandas as pd
@@ -7,6 +9,22 @@ import polars as pl
 import pyarrow.dataset as ds
 from pyarrow import fs
 
+
+df = pl.read_parquet('./data/yellow_tripdata_2024-01.parquet')
+
+def read_func(x):
+    b_data = None
+    with open('./data/yellow_tripdata_2024-02.parquet', 'rb') as f:
+        b_data = f.read()
+    return pl.DataFrame({'A': [b_data]})
+
+c = df.group_by('VendorID').map_groups(read_func)
+c.write_parquet('./data/AA.parquet', use_pyarrow=True)
+
+r_df = pl.read_parquet('./data/AA.parquet')
+f_df = pd.read_parquet(BytesIO(r_df[0, 'A']))
+
+#####
 
 storage_options = {
     "key": "",
