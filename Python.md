@@ -1,3 +1,47 @@
+# MinIO
+```python
+from minio import Minio
+from minio.error import S3Error
+
+
+def list_objects_with_prefix_and_size(bucket_name, prefix, minio_client):
+    try:
+        objects = minio_client.list_objects(
+            bucket_name, 
+            prefix=prefix, 
+            recursive=True, 
+            extra_headers={'x-minio-extract': 'true'}
+        )
+        for obj in objects:
+            print(f"File: {obj.object_name}, Size: {obj.size} bytes")
+    except S3Error as err:
+        print(f"Error listing objects: {err}")
+
+def download_stream(bucket_name, object_name, minio_client):
+    resp = minio_client.get_object(
+        bucket_name, 
+        object_name,
+        request_headers={'x-minio-extract': 'true'}
+    )
+    with resp:
+        for chunk in resp.stream(32*1024):
+            print(chunk)
+
+minio_client = Minio(
+    endpoint='127.0.0.1:9000',
+    access_key='XXX',
+    secret_key='XXX',
+    secure=False
+)
+bucket_name = "data"
+prefix = "AAA/data2.zip/"
+
+list_objects_with_prefix_and_size(bucket_name, prefix, minio_client)
+
+download_stream(bucket_name, "AAA/data2.zip/XXX.png", minio_client)
+#download_stream(bucket_name, "AAA/data2.zip", minio_client)
+```
+
 # Polars + S3
 ```python
 from io import BytesIO
