@@ -27,6 +27,15 @@ def download_stream(bucket_name, object_name, minio_client):
         for chunk in resp.stream(32*1024):
             print(chunk)
 
+def download_stream2(bucket_name, object_name, minio_client):
+    resp = minio_client.get_object(
+        bucket_name, 
+        object_name,
+        request_headers={'x-minio-extract': 'true'}
+    )
+    #return pd.read_parquet(resp)
+    return pl.read_parquet(resp)
+
 minio_client = Minio(
     endpoint='127.0.0.1:9000',
     access_key='XXX',
@@ -40,6 +49,15 @@ list_objects_with_prefix_and_size(bucket_name, prefix, minio_client)
 
 download_stream(bucket_name, "AAA/data2.zip/XXX.png", minio_client)
 #download_stream(bucket_name, "AAA/data2.zip", minio_client)
+
+fs = pa.fs.S3FileSystem(
+    access_key="XXX",
+    secret_key="XXX",
+    endpoint_override="http://127.0.0.1:9000"
+)
+
+with fs.open_output_stream('data/AAA/data3.zip', compression='gzip', buffer_size=None) as s:
+    s.write(b'data')
 ```
 
 # Polars + S3
